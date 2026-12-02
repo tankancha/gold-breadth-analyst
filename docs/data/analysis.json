@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-01T07:15:00+07:00",
+  "generated_at": "2026-12-02T07:14:00+07:00",
   "symbol": "GCM26",
-  "spot_at_analysis": 3670.0,
-  "today_summary": "GCM26 marked $3,670.0 on the 30 Nov scrape, +$103.6 (+2.90%) from the 27 Nov print of $3,566.4 — a clean break of the $3,600 call wall that capped the prior four sessions. ATM IV compressed again to 26.61% (-2.92pp), putting the 1σ daily move at $61.52 (1.68%) and the envelope at $3,608–$3,732. The $3,595–$3,625 positive-GEX pocket (+23.5 / +19.0 / +7.1) that acted as overhead resistance last week now sits beneath spot as a stabilizing shelf, while net GEX across the ±$200 band improved to -94.8 from -113.9. Max pain is still stranded at $4,450, +$780 (+21.3%) above spot, with 81,504 call contracts stacked above $4,000 — a legacy book, not a magnet.",
-  "five_day_thesis": "The five-session story is a vol crush, not a trend reversal: spot has added $154.5 (+4.39%) off the 23 Nov low of $3,515.5 while ATM IV collapsed 38.0% → 26.61% (-11.39pp), the steepest compression in the current cycle. The more important structural signal is gamma decay — window net GEX has drained -345.63 → -240.08 → -135.31 → -135.31 → -79.66, a 77% reduction in dealer short-gamma exposure, which means the reflexive-cascade risk that defined the 23 Nov flush has largely bled out of the book. The scraper's gamma flip estimate has crept up in step, $2,815 → $2,940, though cumulative net GEX still never crosses zero anywhere on the $2,775–$9,100 ladder, so there is no genuine long-gamma regime to rotate into — only a shallower short one. The put wall has held $3,500 for three straight sessions and thickened to 6,991 contracts (+503 vs 27 Nov), making it the single most defended strike in the chain. The Barchart feed break between 24 and 26 Nov still contaminates every OI-derived delta across the full window — call OI 317,729 → 99,858, call wall $5,500 → $5,000, max pain $5,500 → $4,450 — so treat 26–30 Nov as the only comparable OI series.",
+  "spot_at_analysis": 3667.3,
+  "today_summary": "GCM26 stalled at $3,667.3 on the 1 Dec scrape, -$2.7 from the 30 Nov print of $3,670.0 — a flat hold of last week's breakout rather than an extension, with put-call parity confirming the tape at $3,668.9 (0.04% off header). ATM IV compressed another 0.99pp to 25.62%, tightening the 1σ daily move to $59.19 (1.61%) and the envelope to $3,608–$3,727. The structural headline is that full-ladder cumulative net GEX has crossed zero for the first time in this window, -22.24 → +5.91, with the crossing now at $5,000, while the ±$200 band improved to -75.67 from -94.80. Max pain drifted $4,450 → $4,500, now stranded +$833 (+22.7%) above spot behind 85,056 call contracts at or above $4,000 — still a legacy book, not a magnet.",
+  "five_day_thesis": "Across five sessions this has become a gamma-repair story with a stalling tape, and the two are starting to disagree: spot has added only $15.9 (+0.44%) from the 24 Nov print of $3,651.4 even as ATM IV collapsed 36.76% → 25.62% (-11.14pp), so the entire move of the past week is vol mean-reversion rather than directional demand. Dealer short gamma has drained monotonically in the ±$200 band — -113.91 → -113.92 → -94.80 → -75.67, a 34% reduction — and the full ladder's cumulative net GEX has now tipped positive (+5.91) for the first time, meaning the reflexive-cascade risk that defined the late-November flush is substantially spent. The most actionable change is that the -21.43 net-GEX pocket at $3,700 named as the overhead obstacle yesterday has been neutralized to -6.75 on a +1,279 call-OI build at that strike, with $3,950 (+1,151) and $3,750 (+556) filling in behind it — the near-money ceiling has genuinely thinned. Against that, the $3,500 put wall has now anchored four consecutive sessions at 6,912 contracts and remains the single largest short-gamma concentration on the board at -68.85 net GEX, and a fresh divot opened at $3,650 (+2.73 → -5.42) on the window's only meaningful put build (+698). The 24-to-26 Nov Barchart feed break still contaminates every OI-level comparison spanning that gap — call OI 317,729 → 99,858, call wall $5,500 → $5,000 — so 26 Nov onward is the only clean OI series.",
   "what_changed": [
-    "Spot cleared the $3,600 call wall it had failed four sessions running, closing $3,670.0 (+2.90%) and converting that strike into support.",
-    "Negative GEX in the ±$200 window has decayed 77% over five sessions (-345.63 → -79.66) — dealer short-gamma pressure is draining, not intensifying.",
-    "ATM IV compressed a further 2.92pp to 26.61%, now 11.39pp below the 38.0% peak of 23 Nov and tightening the 1σ move to $61.52.",
-    "Resistance rolled up $300: the governing call wall is now $3,900 (4,512 contracts) with $4,000 (4,133) behind it, the $3,600 book having been absorbed.",
-    "The $3,500 put wall thickened to 6,991 contracts (+503) and has anchored three consecutive sessions — 28% of all put OI below spot at one strike.",
-    "Today's flow turned sharply call-skewed, P/C volume 0.41, with 8,233 of 10,137 calls (81%) printing above $4,000 — heaviest at $4,250 (889) and $4,300 (777)."
+    "Cumulative net GEX across the full ladder flipped positive (-22.24 → +5.91) for the first time in the window, with the zero-cross seated at $5,000 — four straight sessions of gamma repair.",
+    "The $3,700 short-gamma pocket collapsed 69% (-21.43 → -6.75) as +1,279 call OI printed at that strike, removing the immediate cap on the breakout.",
+    "Put volume collapsed 74% to 1,106 contracts (from 4,195), taking P/C volume to 0.138 — the thinnest downside-protection bid of the five sessions.",
+    "Call OI added +7,382 but 3,235 of it landed at $4,750–$6,000, and 6,036 of 7,992 calls traded (75%) printed at $4,750 or higher — structured far-upside positioning, not near-money conviction.",
+    "A new negative-gamma divot opened at $3,650 (+2.73 → -5.42) on +698 put OI, the only material put build in the chain, placing a small destabilizer $17 under spot.",
+    "Max pain drifted $4,450 → $4,500 (+$50) while spot went nowhere (-$2.7), widening the gap to +$833 and confirming the pain level as legacy OI rather than a magnet."
   ],
-  "prediction": "Bias turns cautiously bullish while spot holds above the reclaimed $3,595–$3,625 positive-gamma shelf; the immediate obstacle is a -21.4 net GEX pocket at $3,700, just $30 overhead, and clearing it leaves air to $3,800 before the $3,900 call wall (4,512 OI) becomes the real ceiling. The invalidation is a sustained loss of $3,595 — that forfeits the only positive-gamma support in the chain and reopens the -6.99 / -4.06 pockets at $3,550–$3,545 and then the $3,500 wall. Decaying negative gamma plus 26.61% IV argues for a grinding advance with smaller ranges than last week, not an impulsive one, and nothing in positioning supports a drift toward max pain $4,450.",
+  "prediction": "Bias stays cautiously bullish while spot holds the $3,595–$3,630 positive-gamma shelf (+23.53 / +19.21 / +7.16), which is unchanged for a second session and remains the only genuine stabilizer in the chain; with the $3,700 pocket thinned to -6.75, a sustained break there now opens $3,800 (+2.67) with clear air to the $3,900 call wall at 4,506 contracts. The caution is that price has gone flat for a session while the constructive flow sits $1,100 out of the money, so this reads as a grinding, range-bound hold rather than an impulse — expect $3,608–$3,727 to contain most of the session. Invalidation is a sustained loss of $3,595: that forfeits the shelf, re-exposes the $3,650 and $3,550 divots, and puts the $3,500 wall (6,912 OI, -68.85 GEX) back in play.",
   "day_trade_cta": {
-    "bias": "Cautious Bull — Hold the Breakout",
-    "bias_note": "Spot $3,670 above the reclaimed $3,600 wall and the $3,595–$3,625 positive-GEX shelf. Bias flips neutral-to-bearish on a sustained loss of $3,595.",
-    "entry_zone": "$3,600–$3,630",
-    "entry_note": "Buy the first pullback into the positive-gamma shelf and the old call wall now acting as support, with volume confirmation. Chasing above $3,700 pays the short-gamma pocket.",
+    "bias": "Cautious Bull — Range Hold",
+    "bias_note": "Spot $3,667.3 flat (-$2.7) but holding above the intact $3,595–$3,630 positive-GEX shelf, with the $3,700 cap 69% lighter. Bias flips neutral-to-bearish on a sustained loss of $3,595.",
+    "entry_zone": "$3,600–$3,640",
+    "entry_note": "Buy the pullback into the positive-gamma shelf with volume confirmation. A reclaim and hold above $3,700 is the alternate, momentum entry — chasing between $3,670 and $3,700 pays the $3,650 divot for nothing.",
     "pivot": "$3,700",
-    "pivot_note": "Sustained trade above $3,700 clears a -21.4 net GEX pocket and opens $3,800 then the $3,900 call wall. Below it the range $3,600–$3,700 holds and the shelf stays the only level that matters.",
+    "pivot_note": "Sustained trade above $3,700 now clears only a -6.75 pocket (was -21.43) and opens $3,800 then the $3,900 wall. Below it, $3,600–$3,700 stays the operative range and the shelf is the only level that matters.",
     "stop": "$3,578",
-    "stop_note": "-1.02% from the $3,615 entry midpoint, below the positive-gamma shelf. Loss of $3,595 removes the stabilizer and the next real bid is the $3,500 wall.",
+    "stop_note": "-1.16% from the $3,620 entry midpoint, set beneath the shelf. Below $3,595 the stabilizer is gone and the next real bid is $3,500.",
     "targets": [
       "$3,800",
       "$3,900"
     ],
-    "target_note": "T1 $3,800 (1,329 call OI, net GEX +1.58) — take 50% off. T2 $3,900 call wall, 4,512 contracts — exit the remainder.",
-    "risk_label": "SHORT GAMMA — DECAYING",
-    "risk_note": "ATM IV 26.61%, 1σ $61.52 (1.68%), window net GEX -94.8 and 77% lighter than five sessions ago. Expect ~1.7% ranges — contained versus last week, but cumulative GEX is negative across the entire ladder, so keep size at 70–80%."
+    "target_note": "T1 $3,800 (net GEX +2.67, 16.27 call gamma) — take 50% off. T2 $3,900 call wall at 4,506 contracts — exit the remainder.",
+    "risk_label": "SHORT GAMMA — REPAIRING",
+    "risk_note": "ATM IV 25.62%, 1σ $59.19 (1.61%), ±$200 net GEX -75.67 and 34% lighter than five sessions ago. Expect ~1.6% ranges, the tightest of the window; the $3,500 wall still carries -68.85, so keep size at 80%."
   }
 }
