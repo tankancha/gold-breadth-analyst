@@ -1,27 +1,7 @@
 {
-  "generated_at": "2026-12-01T12:16:21.436583+00:00",
+  "generated_at": "2026-12-02T18:33:41.904913+00:00",
   "window_days": 5,
   "days": [
-    {
-      "date": "2026-11-24",
-      "spot": 3651.4,
-      "max_pain": 5500,
-      "pc_oi_ratio": 0.3,
-      "atm_iv": 36.76,
-      "total_call_oi": 317729,
-      "total_put_oi": 94799,
-      "total_call_vol": 3250,
-      "total_put_vol": 2898,
-      "put_wall": 3700,
-      "put_wall_oi": 5690,
-      "call_wall": 5500,
-      "call_wall_oi": 16556,
-      "gex_sign": "negative",
-      "gex_total_window": -240.08,
-      "gex_flip_strike": 2925,
-      "scraped_at": "2026-11-24T07:06:14.775001+00:00",
-      "symbol": "GCM26"
-    },
     {
       "date": "2026-11-26",
       "spot": 3566.3,
@@ -101,40 +81,60 @@
       "gex_flip_strike": 2940,
       "scraped_at": "2026-12-01T12:16:21.157669+00:00",
       "symbol": "GCM26"
+    },
+    {
+      "date": "2026-12-03",
+      "spot": 3629.2,
+      "max_pain": 4480,
+      "pc_oi_ratio": 0.53,
+      "atm_iv": 25.21,
+      "total_call_oi": 110765,
+      "total_put_oi": 59068,
+      "total_call_vol": 4200,
+      "total_put_vol": 4321,
+      "put_wall": 3500,
+      "put_wall_oi": 6911,
+      "call_wall": 5000,
+      "call_wall_oi": 4937,
+      "gex_sign": "negative",
+      "gex_total_window": -69.67,
+      "gex_flip_strike": 2910,
+      "scraped_at": "2026-12-02T18:33:41.605658+00:00",
+      "symbol": "GCM26"
     }
   ],
   "deltas": {
-    "spot_change": 15.9,
-    "max_pain_drift": -1000,
-    "iv_change_pp": -11.14,
-    "pc_oi_change": 0.24,
+    "spot_change": 62.9,
+    "max_pain_drift": 30,
+    "iv_change_pp": -4.32,
+    "pc_oi_change": -0.03,
     "put_wall_migration": [
-      3700,
+      3500,
       3500,
       3500,
       3500,
       3500
     ],
     "call_wall_migration": [
-      5500,
+      5000,
       5000,
       5000,
       5000,
       5000
     ],
     "max_pain_path": [
-      5500,
       4450,
       4450,
       4450,
-      4500
+      4500,
+      4480
     ],
     "spot_path": [
-      3651.4,
       3566.3,
       3566.4,
       3670.0,
-      3667.3
+      3667.3,
+      3629.2
     ]
   }
 }
