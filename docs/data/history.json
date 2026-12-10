@@ -1,27 +1,7 @@
 {
-  "generated_at": "2026-12-09T07:58:25.473562+00:00",
+  "generated_at": "2026-12-10T11:34:31.407546+00:00",
   "window_days": 5,
   "days": [
-    {
-      "date": "2026-12-03",
-      "spot": 3629.2,
-      "max_pain": 4480,
-      "pc_oi_ratio": 0.53,
-      "atm_iv": 25.21,
-      "total_call_oi": 110765,
-      "total_put_oi": 59068,
-      "total_call_vol": 4200,
-      "total_put_vol": 4321,
-      "put_wall": 3500,
-      "put_wall_oi": 6911,
-      "call_wall": 5000,
-      "call_wall_oi": 4937,
-      "gex_sign": "negative",
-      "gex_total_window": -69.67,
-      "gex_flip_strike": 2910,
-      "scraped_at": "2026-12-02T18:33:41.605658+00:00",
-      "symbol": "GCM26"
-    },
     {
       "date": "2026-12-04",
       "spot": 3772.5,
@@ -101,12 +81,32 @@
       "gex_flip_strike": 3040,
       "scraped_at": "2026-12-09T07:58:25.249727+00:00",
       "symbol": "GCM26"
+    },
+    {
+      "date": "2026-12-10",
+      "spot": 3803.2,
+      "max_pain": 4400,
+      "pc_oi_ratio": 0.53,
+      "atm_iv": 26.3,
+      "total_call_oi": 116841,
+      "total_put_oi": 62360,
+      "total_call_vol": 4176,
+      "total_put_vol": 1972,
+      "put_wall": 3500,
+      "put_wall_oi": 7517,
+      "call_wall": 4000,
+      "call_wall_oi": 4900,
+      "gex_sign": "positive",
+      "gex_total_window": 116.79,
+      "gex_flip_strike": 3045,
+      "scraped_at": "2026-12-10T11:34:31.145944+00:00",
+      "symbol": "GCM26"
     }
   ],
   "deltas": {
-    "spot_change": 169.3,
+    "spot_change": 30.7,
     "max_pain_drift": -50,
-    "iv_change_pp": 0.6,
+    "iv_change_pp": 1.58,
     "pc_oi_change": 0.0,
     "put_wall_migration": [
       3500,
@@ -116,25 +116,25 @@
       3500
     ],
     "call_wall_migration": [
-      5000,
       4500,
       4500,
       4500,
-      4500
+      4500,
+      4000
     ],
     "max_pain_path": [
-      4480,
       4450,
       4500,
       4425,
-      4430
+      4430,
+      4400
     ],
     "spot_path": [
-      3629.2,
       3772.5,
       3784.9,
       3786.8,
-      3798.5
+      3798.5,
+      3803.2
     ]
   }
 }
