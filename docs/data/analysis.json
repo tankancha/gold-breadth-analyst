@@ -1,33 +1,30 @@
 {
-  "generated_at": "2026-12-09T07:13:31+07:00",
+  "generated_at": "2026-12-10T07:14:00+07:00",
   "symbol": "GCM26",
-  "spot_at_analysis": 3786.8,
-  "today_summary": "GCM26 at $3,786.8 on the 2026-12-08 chain (49 DTE), confirmed independently by put-call parity at $3,787.3. The chain is structurally call-heavy (P/C OI 0.53, 117,682 calls vs 62,465 puts), but today's flow inverted: put volume 3,505 beat call volume 3,272 for a 1.07 volume ratio, the first put-dominant session in the 5-day window. Max pain $4,425 sits $638 (+16.8%) above spot, far too distant to act as a magnet, so the live structure is the $3,500 put wall (7,307 OI) against the $3,900 call pillar (4,701 OI). ATM IV 26.44% implies a 1σ daily move of $63 (1.67%), an expected range of $3,724-$3,850.",
-  "five_day_thesis": "Spot has climbed $119.5 (+3.26%) from $3,667.3 on 2026-12-01 while max pain drifted $75 lower, $4,500 to $4,425 - price and the pain point converging from both ends, though a $638 gap still remains. The decisive change was GEX flipping negative to positive on 2026-12-04 and holding three straight sessions, with the window total swinging from -52.1 to +93.8: dealer posture moved from vol-amplifying to stabilizing, which is why the $3,772-$3,787 shelf has held for three days. The call wall collapsed $5,000 to $4,500 on 12-04 and stayed there (5,765 OI), pulling the ceiling $500 closer, while the $3,500 put wall never moved across all five days and added 395 contracts to 7,307 - the most stable feature of this cycle. ATM IV expanded +0.82pp from 25.62% to 26.44% rather than compressing, so this rally is being paid up for, not sold into. The tell: today's 2,046-lot put volume at $3,600 against standing OI of 3,354 is the largest single-strike flow in the window and the first real downside hedging demand to appear inside the uptrend.",
+  "spot_at_analysis": 3798.5,
+  "today_summary": "GCM26 marked $3,798.50 with ATM IV 25.81% and a decisively call-heavy book — 116,953 call OI against 61,554 put OI for a P/C OI ratio of 0.53. Max pain sits $631 above spot at $4,430, the genuine global pain minimum but a structural artifact of legacy upside OI rather than a tradable magnet at 48 DTE. Net GEX across the ±20% window is +112.03, a 5-day high, and the ±$200 band around spot is +42.50 — dealers are long gamma here, which caps range. The 1σ daily move is $61.76 (1.63%), framing today at $3,737–$3,860.",
+  "five_day_thesis": "Spot is +$169.30 (+4.67%) over the 5-session window, but essentially all of it was the 12-03 → 12-04 gap (+$143.30); the last three sessions have ground out just +$13.60 combined, and that stall is a gamma story. Net GEX flipped negative → positive on 12-04 (−69.67 → +67.52) and has compounded every session since to +112.03, converting dealers from vol-amplifiers into vol-dampeners exactly as price went inert. The $3,500 put wall has held all five sessions at 7,243 OI — 2.6× the next-largest put strike — while the call wall slid $5,000 → $4,500 on 12-04 and has bled OI four days running (6,048 → 5,658), so the ceiling is drifting lower even as the floor stays bolted down. Max pain drifted −$50 (4,480 → 4,430) against a +$169 spot advance, meaning price closed roughly $219 of the gap to pain without pain coming to meet it. ATM IV is +0.6pp net (25.21% → 25.81%) but rolled over from Tuesday's 26.44% peak, and put volume collapsed 61% (3,505 → 1,357) to a 0.40 volume P/C — one-sided call flow on thin absolute turnover, which is continuation positioning, not conviction.",
   "what_changed": [
-    "GEX sign held positive a third consecutive session - window total +93.8 vs -52.14 on 2026-12-01, dealers now dampening rather than amplifying moves",
-    "Call wall anchored at $4,500 since 12-04 (5,765 OI) after migrating down from $5,000 - resistance ceiling $500 closer to spot",
-    "Put wall unmoved at $3,500 all five days, OI building 6,912 to 7,307 (+395) - strongest and most persistent floor in the cycle",
-    "Max pain drifted $4,500 to $4,425 (-$75) while spot rose $119.5 - two-sided convergence, but $638 of gap left",
-    "ATM IV expanded 25.62% to 26.44% (+0.82pp) - premium being bid into strength, not decaying",
-    "Put volume overtook call volume for the first time in the window (3,505 vs 3,272, ratio 1.07), led by 2,046 lots at $3,600"
+    "Net GEX built to +112.03 from −69.67 on 12-03 — fifth straight session of dealer long-gamma accumulation, a window high",
+    "Call wall OI eroded 6,048 → 5,658 at $4,500 across four sessions — upside supply thinning, not rebuilding",
+    "Put wall $3,500 unchanged 5 of 5 days at 7,243 OI — the single most durable structure in the chain",
+    "Put volume collapsed 3,505 → 1,357 (−61%), dragging volume P/C to 0.40 — downside hedging demand has evaporated",
+    "ATM IV rolled off the 26.44% Tuesday high to 25.81% — premium decay re-favors sellers inside the 1σ band",
+    "Max pain drifted −$50 to $4,430 while spot gained $169 — the gap closed from the price side only"
   ],
-  "prediction": "Bias cautiously bullish above $3,700. Positive local gamma (+58.4 net GEX within ±$200 of spot) and the pinned $3,500 floor favor a continued grind toward the $3,900 call pillar, where 4,701 OI and +48.5 net GEX form the first hard cap. Below $3,700 the structure inverts - cumulative GEX is -172.6 beneath spot and the true gamma flip sits well above at $4,250 - so losing $3,700 reactivates short-gamma acceleration toward $3,600 and the $3,500 wall.",
+  "prediction": "Bias is constructive but range-bound: long dealer gamma at +42.50 within ±$200 argues for mean-reversion inside $3,737–$3,860 rather than trend, and $3,900 is the real line — 4,288 call OI and 941 lots traded there today, 28% of the session's entire call volume. A sustained break above $3,900 removes the nearest gamma cap and opens the $4,000–$4,095 OI shelf (8,701 call OI). The bullish case invalidates below $3,700, where net OI by bucket turns put-dominated and the slide toward the $3,500 wall becomes the path of least resistance.",
   "day_trade_cta": {
-    "bias": "Cautious Bull",
-    "bias_note": "Spot $3,786.8 holding a three-day shelf with dealers long local gamma. Bias flips bearish on a sustained break of $3,700.",
-    "entry_zone": "$3,740-$3,790",
-    "entry_note": "Buy pullbacks toward the 1σ lower band ($3,724) while price holds above the $3,700 put shelf (1,904 OI). Require volume confirmation on the turn.",
-    "pivot": "$3,800",
-    "pivot_note": "Sustained trade above $3,800 opens $3,900 then $4,000. Rejection back under $3,770 puts $3,700 in play.",
-    "stop": "$3,700",
-    "stop_note": "-1.5% from entry midpoint. Below it cumulative GEX is -172.6 and the $3,600 / $3,500 short-gamma path opens.",
-    "targets": [
-      "$3,900",
-      "$4,000"
-    ],
-    "target_note": "T1 $3,900 call pillar (4,701 OI, +48.5 net GEX) - take 50% off. T2 $4,000 (4,857 OI, +40.4 net GEX) - exit remaining.",
-    "risk_label": "ELEVATED VOL",
-    "risk_note": "ATM IV 26.44% and expanding; 1σ daily $63 (1.67%). Expected range $3,724-$3,850 - size for a 1.7% daily swing."
+    "bias": "Range Bull",
+    "bias_note": "Long gamma (+42.50 within ±$200) dampens trend; buy weakness inside the 1σ band rather than chase strength. Bias flips bearish below $3,700.",
+    "entry_zone": "$3,760–$3,800",
+    "entry_note": "Accumulate on rotation into the lower half of the 1σ band; the $3,800–$3,895 bucket is OI-neutral (−176), so there is no wall working against entries here.",
+    "pivot": "$3,860",
+    "pivot_note": "Top of the 1σ envelope. Sustained trade above → $3,900 call wall comes into play. Sustained trade below → drift back to the $3,700 put shelf (1,904 OI).",
+    "stop": "$3,735",
+    "stop_note": "−1.2% from the $3,780 entry midpoint, just under the $3,737 1σ floor. Below it the $3,500–$3,595 put block (10,944 OI) sets the gradient.",
+    "targets": ["$3,860", "$3,900"],
+    "target_note": "T1 is the 1σ cap — take 50% off. T2 is the $3,900 call wall where today's 941-lot call flow concentrated; exit the rest into it.",
+    "risk_label": "LONG GAMMA — RANGE RISK",
+    "risk_note": "IV 25.81% implies a 1.63% daily range, but positive dealer gamma has suppressed realized vol for three sessions. Breakout attempts fail more often than they carry — size for chop, not trend."
   }
 }
