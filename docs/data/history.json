@@ -1,27 +1,7 @@
 {
-  "generated_at": "2026-12-10T11:34:31.407546+00:00",
+  "generated_at": "2026-12-11T12:20:36.328395+00:00",
   "window_days": 5,
   "days": [
-    {
-      "date": "2026-12-04",
-      "spot": 3772.5,
-      "max_pain": 4450,
-      "pc_oi_ratio": 0.53,
-      "atm_iv": 24.72,
-      "total_call_oi": 116112,
-      "total_put_oi": 61762,
-      "total_call_vol": 6550,
-      "total_put_vol": 3023,
-      "put_wall": 3500,
-      "put_wall_oi": 7340,
-      "call_wall": 4500,
-      "call_wall_oi": 6048,
-      "gex_sign": "positive",
-      "gex_total_window": 67.52,
-      "gex_flip_strike": 3020,
-      "scraped_at": "2026-12-04T11:41:20.276682+00:00",
-      "symbol": "GCM26"
-    },
     {
       "date": "2026-12-07",
       "spot": 3784.9,
@@ -101,12 +81,32 @@
       "gex_flip_strike": 3045,
       "scraped_at": "2026-12-10T11:34:31.145944+00:00",
       "symbol": "GCM26"
+    },
+    {
+      "date": "2026-12-11",
+      "spot": 3746.8,
+      "max_pain": 4400,
+      "pc_oi_ratio": 0.53,
+      "atm_iv": 26.47,
+      "total_call_oi": 117721,
+      "total_put_oi": 62943,
+      "total_call_vol": 3578,
+      "total_put_vol": 3210,
+      "put_wall": 3500,
+      "put_wall_oi": 7460,
+      "call_wall": 4000,
+      "call_wall_oi": 4994,
+      "gex_sign": "positive",
+      "gex_total_window": 43.16,
+      "gex_flip_strike": 3000,
+      "scraped_at": "2026-12-11T12:20:36.017835+00:00",
+      "symbol": "GCM26"
     }
   ],
   "deltas": {
-    "spot_change": 30.7,
-    "max_pain_drift": -50,
-    "iv_change_pp": 1.58,
+    "spot_change": -38.1,
+    "max_pain_drift": -100,
+    "iv_change_pp": 0.96,
     "pc_oi_change": 0.0,
     "put_wall_migration": [
       3500,
@@ -119,22 +119,22 @@
       4500,
       4500,
       4500,
-      4500,
+      4000,
       4000
     ],
     "max_pain_path": [
-      4450,
       4500,
       4425,
       4430,
+      4400,
       4400
     ],
     "spot_path": [
-      3772.5,
       3784.9,
       3786.8,
       3798.5,
-      3803.2
+      3803.2,
+      3746.8
     ]
   }
 }
