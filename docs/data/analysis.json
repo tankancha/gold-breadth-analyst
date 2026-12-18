@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-17T07:08:52+07:00",
+  "generated_at": "2026-12-18T07:12:00+07:00",
   "symbol": "GCM26",
-  "spot_at_analysis": 3738.7,
-  "today_summary": "GCM26 marked $3,738.70, a fifth consecutive lower print but only -$5.80 on the session, and the full 5-day slide of $59.80 equals exactly 1.00x the $59.89 one-day 1σ. Net GEX is positive again at +54.51 across the ±20% window (+41.13 within ±$200 of spot), with the gamma flip at $2,995 leaving spot $744 deep inside stabilizing territory. Flow balanced out hard: 3,011 call contracts against 3,071 puts (1.02x) versus yesterday's 2.15x put skew, with the heaviest single prints at $3,950 calls (368) and $3,525 puts (311). ATM IV eased to 25.43%, setting the 1σ envelope at $3,678.80-$3,798.60 against a chain that still carries 120,187 call OI to 64,041 put OI (0.53).",
-  "five_day_thesis": "The five-session story is volatility collapse, not direction: realized vol across the window ran 10.18% annualized against 25.43% implied, a 15.25pp gap, and the entire $59.80 decline from $3,798.50 to $3,738.70 amounts to one 1σ day stretched over five sessions with each step smaller than the last (-$56.40, -$2.30, -$5.80). Dealer gamma stayed positive every session (112.03 → 54.51 in the ±20% window, flip strike drifting 3,040 → 2,995), so the grind lower has been damped rather than amplified — the negative-GEX print flagged on 12-15 never reached the committed record and has fully reverted. Max pain has been welded to $4,400 for all five days (4,430 → 4,400) while spot fell, stranding it $661.30 above market — 11.0σ and +17.7% — which marks it as legacy open interest, not an upward magnet. The one structural change worth trading sits beneath price: the $3,500 put wall shed 1,245 contracts (7,243 → 5,998, -17.2%) after holding flat for four sessions, the first real erosion of the floor, while the $4,000 call wall added 426 since 12-10 (4,900 → 5,326). Net chain growth skewed to calls over the window (+3,234 call OI vs +2,487 put OI), so positioning is quietly rebuilding upside exposure even as spot drifts.",
+  "spot_at_analysis": 3639.7,
+  "today_summary": "GCM26 broke $3,639.70, a $99.00 single-session drop (-2.65%) that equals 1.65x the prior day's $59.89 1\u03c3 and sliced clean through the $3,678.80 range floor the last two sessions were built on. Net GEX flipped hard negative for the first time in the committed record: -24.97 across the \u00b120% window and -107.34 within \u00b1$200 of spot, inverting the +41.13 near-spot cushion that held 12 Dec through 16 Dec. ATM IV ticked up to 25.93% (+0.50pp) while realized vol jumped 10.18% \u2192 17.09% annualized, narrowing the implied-realized gap from 15.25pp to 8.84pp. The 1\u03c3 envelope is now $3,580.25-$3,699.15, with spot sitting $39.70 above a positive-gamma shelf at $3,600 (4,055 call OI, net GEX +20.47) and a negative void beneath it down to the $3,500 put wall.",
+  "five_day_thesis": "Five sessions ago this was a damped grind; it is now a vol-expansion break, and the switch happened in one print. Spot has fallen $163.50 (-4.30%) from $3,803.20, but $99.00 of that \u2014 61% of the entire move \u2014 landed on the last session alone, after three near-flat days of -$56.40, -$2.30 and -$5.80 lulled realized vol down to 10.18%. The dealer-gamma regime inverted with it: the \u00b120% window ran +116.79, +43.16, +48.58, +54.51 and then -24.97, so the negative print flagged and reverted on 12-15 has this time arrived with price confirmation, and the near-spot book at -107.34 within \u00b1$200 now amplifies rather than dampens. The structural tell was in place before the break \u2014 the $3,500 put wall has bled 2,064 contracts over the window (7,517 \u2192 5,453, -27.5%), shedding another 545 into this session, so the floor thinned as price travelled toward it rather than being defended. Max pain has not moved off $4,400 for all five days while spot fell $163.50, leaving it +$760.30 and 12.8\u03c3 above market \u2014 conclusively legacy open interest with no magnetic pull, and the $493 of call-wall growth at $4,000 is premium-selling residue, not a directional bid.",
   "what_changed": [
-    "Realized vol of 10.18% annualized against 25.43% implied — a 15.25pp spread and the widest structural feature in the chain",
-    "Net GEX reverted positive (+54.51 window, +41.13 within ±$200) — the 12-15 negative print did not persist and dealers are damping range again",
-    "Put wall at $3,500 shed 1,245 contracts (7,243 → 5,998, -17.2%) after four flat sessions — first material erosion of the floor",
-    "Put/call volume ratio collapsed 2.15 → 1.02 (3,071 puts vs 3,011 calls) — the defensive hedging bid has stopped",
-    "Max pain pinned at $4,400 every session while spot fell $59.80, now 11.0σ above market — legacy OI, not a target",
-    "Snapshot vintage is 16 Dec 17:20 BKK — no 17 Dec scrape has landed, so these levels are one session old"
+    "Net GEX flipped positive \u2192 negative (+54.51 \u2192 -24.97 window; +41.13 \u2192 -107.34 within \u00b1$200) \u2014 the first confirmed regime inversion in the record",
+    "Spot broke -$99.00 (-2.65%) in one session, 1.65x the $59.89 1\u03c3 and below the $3,665 stop that defined yesterday's range thesis",
+    "Realized vol rose 10.18% \u2192 17.09% annualized against implied 25.93% \u2014 the implied-realized edge narrowed from 15.25pp to 8.84pp",
+    "Put wall at $3,500 shed another 545 contracts (5,998 \u2192 5,453), now -27.5% over five sessions \u2014 the floor is thinning into the approach",
+    "Put volume concentrated at $3,300 (766 contracts, the session's heaviest single print) \u2014 hedging has moved below the wall, not to it",
+    "Snapshot vintage is 17 Dec 10:33 BKK \u2014 no 18 Dec scrape has landed, so these levels are one session old and the break may already have extended"
   ],
-  "prediction": "Bias neutral-to-range between the $3,700 shelf (1,911 put OI) and the $3,900 call wall (4,614 call OI, net GEX +45.80), with positive gamma of +41.13 within ±$200 arguing for mean-reversion off both edges rather than a breakout. Realized vol at 10.18% versus 25.43% implied hands the edge to premium sellers, and the 1σ envelope of $3,678.80-$3,798.60 should contain the session. A sustained close below $3,678.80 invalidates: that reopens $3,600, where net GEX turns sticky at +19.60 on 4,035 call OI, and then the eroding $3,500 wall at -55.77 net GEX.",
+  "prediction": "Bias bearish below $3,700 while near-spot GEX holds at -107.34, which converts further selling into dealer selling rather than absorption. First objective is the $3,600 positive-gamma shelf (4,055 call OI, net GEX +20.47), where the move should stall or chop; a sustained break of the $3,580.25 1\u03c3 floor opens a thin negative pocket with no OI support until the eroding $3,500 wall (-54.32 net GEX). A reclaim of $3,715 invalidates \u2014 that puts price back above the $3,700 shelf and argues the $99.00 break was a single-session liquidation rather than a regime change.",
   "day_trade_cta": {
-    "bias": "Neutral / Range",
-    "bias_note": "Positive gamma +41.13 within ±$200 and realized vol 10.18% vs 25.43% implied. Thesis breaks on a close outside $3,678.80-$3,798.60.",
-    "entry_zone": "$3,690-$3,715",
-    "entry_note": "Fade the lower edge — buy the $3,700 shelf (1,911 put OI) down toward the $3,678.80 1σ floor. Mirror shorts at $3,790-$3,800; do not initiate mid-range at $3,740.",
-    "pivot": "$3,740",
-    "pivot_note": "Spot sits on the pivot. Sustained above → $3,800 then the $3,900 call wall. Sustained below → $3,700 then the $3,678.80 1σ floor.",
-    "stop": "$3,665",
-    "stop_note": "-0.9% from entry midpoint, just below the $3,678.80 1σ lower bound. Outside the envelope the range thesis is void.",
+    "bias": "Bearish / Vol Expansion",
+    "bias_note": "Near-spot GEX -107.34 within \u00b1$200 after five positive sessions. Thesis voids on a sustained reclaim of $3,715.",
+    "entry_zone": "$3,675-$3,700",
+    "entry_note": "Sell rallies into the $3,700 shelf (1,264 call OI, net GEX -8.36) rather than chasing $3,639 \u2014 negative gamma means retracements are fast but shallow. Do not short beneath $3,600 into the positive shelf.",
+    "pivot": "$3,600",
+    "pivot_note": "The gamma shelf, not a round number: 4,055 call OI and net GEX +20.47. Sustained below \u2192 $3,550 then the $3,500 wall. Sustained above \u2192 range repair toward $3,700.",
+    "stop": "$3,718",
+    "stop_note": "+1.4% from entry midpoint, above the $3,700 shelf. A reclaim there restores the positive-gamma structure the break just destroyed.",
     "targets": [
-      "$3,800",
-      "$3,850",
-      "$3,900"
+      "$3,600",
+      "$3,550",
+      "$3,500"
     ],
-    "target_note": "T1 $3,800 (1,665 call OI, net GEX +6.07) take 50% off. T2 $3,850 thin shelf, trail. T3 $3,900 call wall (4,614 OI, +45.80 net GEX) — exit, do not hold through it.",
-    "risk_label": "LOW VOL REGIME",
-    "risk_note": "Positive GEX with realized 10.18% against 25.43% implied implies a 0.5-1.0% daily range, well inside the $59.89 1σ. Range trades can carry normal size; breakout trades are paying 2.5x for vol that has not arrived."
+    "target_note": "T1 $3,600 gamma shelf \u2014 take 50% off, it is the most likely stall. T2 $3,550 (1,779 put OI, net GEX -17.70) trail the rest. T3 $3,500 wall (5,453 put OI, -54.32 net GEX) \u2014 exit, the eroded floor is still the heaviest OI on the board.",
+    "risk_label": "VOL EXPANSION",
+    "risk_note": "Negative GEX with realized vol doubling to 17.09% implies a 1.5-2.5% daily range against the $59.45 1\u03c3. Cut size 30-50% versus the range regime, and expect slippage \u2014 the $3,600-$3,500 corridor carries thin per-strike OI between the walls."
   }
 }
